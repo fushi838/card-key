@@ -3,5 +3,6 @@
 43.248.3.57:56232
 43.248.3.57:56112
 --------------------
-企业云锁：7AB661216E3C0BE53BD1EDD732D12143
+驱动版本：7AB661216E3C0BE53BD1EDD732D12143
+驱动更新：https://fushi838.github.io/card-key/GSCCore64.dll
 火绒保镖：https://fushi838.github.io/card-key/20261201.dat
